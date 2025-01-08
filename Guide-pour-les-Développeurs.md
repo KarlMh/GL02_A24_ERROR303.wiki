@@ -132,6 +132,7 @@ Une version complète (plan de test) sur Google Drive.
 ## **Contributeurs**
 
 - **Karl MEHANNA**
+- **Cheikh DIOP**
 
 ---
 
