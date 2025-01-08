@@ -9,15 +9,26 @@ Ce document est destiné aux développeurs souhaitant maintenir ou améliorer le
 ### **Structure des Répertoires**
 Le projet est organisé comme suit :
 ```plaintext
-├── /src
-│   ├── parser.js       # Parse les fichiers .cru pour extraire les données.
-│   ├── scheduler.js    # Gère la planification et l'organisation des données.
-│   ├── visualizer.js   # Génère les graphiques (ex. taux d'occupation).
-│   ├── utils.js        # Fonctions utilitaires (par ex. gestion des erreurs, formatage).
-├── main.js             # Point d'entrée principal de l'application.
-├── package.json        # Fichier de configuration des dépendances.
-├── /tests              # Contient les tests unitaires pour les modules.
-└── README.md           # Documentation principale du projet.
+├── main.js                 # Point d'entrée principal, initialise l'application
+├── parser.js              # Parse et valide les fichiers .cru
+├── package.json          # Configuration des dépendances
+├── package-lock.json     # Verrouillage des versions des dépendances
+├── README.md            # Documentation du projet
+├── /sample
+│   └── edttotal_clean.cru    # Fichier de données d'exemple
+├── /spec
+│   └── jasmin_unit_test.spec.js  # Tests unitaires 
+│   └── /support
+│       └──jasmine.json        # Configuration des tests Jasmine
+├── SPEC-1.js      # Affichage des salles d'un cours
+├── SPEC-2.js      # Gestion des capacités des salles
+├── SPEC-3.js      # Recherche des créneaux libres
+├── SPEC-4.js      # Recherche des salles libres
+├── SPEC-6.js      # Génération de fichiers iCalendar
+├── SPEC-7.js      # Vérification des chevauchements
+├── SPEC-8.js      # Classement des salles par capacité
+├── SPEC-9.js      # Visualisation du taux d'occupation
+├── terminalcommande.js    # Gère l'interface utilisateur en ligne de commande
 ```
 
 ### **Dépendances Clés**
