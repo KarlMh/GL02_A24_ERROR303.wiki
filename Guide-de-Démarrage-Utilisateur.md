@@ -182,4 +182,4 @@ Il permet de :
 ---
 
 ## Contributeurs
-- **Karl Mehanna**
+- **Karl MEHANNA**
