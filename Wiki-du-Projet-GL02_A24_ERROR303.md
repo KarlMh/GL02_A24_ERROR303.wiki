@@ -1,4 +1,4 @@
-# Wiki du Projet GL02_A24_ERROR303
+# Page 1: Guide de Démarrage Utilisateur
 
 ## Aperçu du Projet
 GL02_A24_ERROR303 est un outil de ligne de commande conçu pour gérer et analyser les plannings des salles de classe à partir de fichiers structurés au format `.cru`.  
@@ -182,7 +182,4 @@ Il permet de :
 ---
 
 ## Contributeurs
-- **Anaëlle MELO**
-- **Icham LECORVAISIER**
-- **Florent PERROUX**
 - **Karl Mehanna**
