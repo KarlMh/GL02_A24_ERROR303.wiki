@@ -144,6 +144,7 @@ Une version complète (plan de test) sur Google Drive.
 
 - **Karl MEHANNA**
 - **Cheikh DIOP**
+- **Tatiana NOUGWA**
 
 ---
 
